@@ -137,6 +137,14 @@ a{color:inherit}
 .mini-grid div::before{content:"";display:block;height:44px;border-radius:7px;margin-bottom:6px;background:var(--c)}
 .mini-grid strong{display:block;font-size:12px}
 .pf ul{margin:16px 0 24px;padding-left:20px;color:var(--muted)}
+.pfg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:30px}
+@media(max-width:860px){.pfg{grid-template-columns:1fr}}
+.pcard{display:flex;flex-direction:column}
+.pcard .browser{text-decoration:none;margin-bottom:20px}
+.pcard h3{font-size:22px;margin-bottom:4px}
+.pcard .tag{color:var(--blue);font-weight:600;font-size:14px}
+.pcard ul{margin:12px 0 20px;padding-left:20px;color:var(--muted);flex:1}
+.pcard .btn{align-self:flex-start}
 /* calculator */
 .calc{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px;align-items:start}
 @media(max-width:860px){.calc{grid-template-columns:1fr}}
@@ -241,24 +249,41 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--muted);font-size
 
 <section class="band soft" id="portafolio">
   <div class="wrap">
-    <h2>Mira una página que hicimos</h2>
-    <div class="pf">
-      <a class="browser" href="https://brisa-marina.onrender.com" target="_blank" rel="noopener" style="text-decoration:none" aria-label="Abrir la demo Brisa Marina">
-        <div class="bar"><i></i><i></i><i></i><span>brisa-marina.onrender.com</span></div>
-        <div class="mini-hero"><b>Del mar a tu mesa, fresco cada mañana.</b>Pescadería y restaurante · Domicilios</div>
-        <div class="mini-grid">
-          <div style="--c:#ff9e80"><strong>Camarón</strong>$38.000</div>
-          <div style="--c:#90caf9"><strong>Pulpo</strong>$68.000</div>
-          <div style="--c:#ef9a9a"><strong>Atún</strong>$34.000</div>
-          <div style="--c:#a5d6a7"><strong>Ceviche</strong>$32.000</div>
-        </div>
-      </a>
-      <div>
-        <h3 style="font-size:26px">Brisa Marina · Pescadería y restaurante</h3>
-        <p class="lead" style="margin-top:8px">Ejemplo del paquete Negocio, hecho como demostración:</p>
-        <ul><li>Tienda con 12 productos y precios en pesos</li><li>Menú del restaurante por categorías</li><li>Carrito que envía el pedido completo por WhatsApp</li><li>Reservas de mesa y mapa</li></ul>
-        <a class="btn b-blue" href="https://brisa-marina.onrender.com" target="_blank" rel="noopener">Ver la página en vivo</a>
-      </div>
+    <h2>Mira páginas que hemos hecho</h2>
+    <p class="lead">Ábrelas desde tu celular: así las ven los clientes.</p>
+    <div class="pfg">
+      <article class="pcard">
+        <a class="browser" href="https://brisa-marina.onrender.com" target="_blank" rel="noopener" aria-label="Abrir la página Brisa Marina">
+          <div class="bar"><i></i><i></i><i></i><span>brisa-marina.onrender.com</span></div>
+          <div class="mini-hero"><b>Del mar a tu mesa, fresco cada mañana.</b>Pescadería y restaurante · Domicilios</div>
+          <div class="mini-grid">
+            <div style="--c:#ff9e80"><strong>Camarón</strong>$38.000</div>
+            <div style="--c:#90caf9"><strong>Pulpo</strong>$68.000</div>
+            <div style="--c:#ef9a9a"><strong>Atún</strong>$34.000</div>
+            <div style="--c:#a5d6a7"><strong>Ceviche</strong>$32.000</div>
+          </div>
+        </a>
+        <h3>Brisa Marina · Pescadería y restaurante</h3>
+        <p class="tag">Paquete Negocio · Demostración</p>
+        <ul><li>Tienda con productos y precios en pesos</li><li>Menú del restaurante y reservas</li><li>Carrito que envía el pedido por WhatsApp</li></ul>
+        <a class="btn b-blue" href="https://brisa-marina.onrender.com" target="_blank" rel="noopener">Ver la página</a>
+      </article>
+      <article class="pcard">
+        <a class="browser" href="https://farallones-landing.onrender.com" target="_blank" rel="noopener" aria-label="Abrir la página Atlético Deportivo Farallones">
+          <div class="bar"><i></i><i></i><i></i><span>farallones-landing.onrender.com</span></div>
+          <div class="mini-hero" style="background:linear-gradient(100deg,#0b3d1f 40%,#1e8e3e)"><b>Aquí empieza su camino en el fútbol</b>Escuela de fútbol · Cali · 5 a 13 años</div>
+          <div class="mini-grid" style="background:#eef6ee">
+            <div style="--c:#a5d6a7"><strong>Semillero</strong>5 a 6 años</div>
+            <div style="--c:#81c784"><strong>Formación</strong>12 a 13</div>
+            <div style="--c:#ffe082"><strong>Horarios</strong>Por sede</div>
+            <div style="--c:#90caf9"><strong>App</strong>Progreso</div>
+          </div>
+        </a>
+        <h3>Atlético Deportivo Farallones</h3>
+        <p class="tag">Escuela de fútbol en Cali · Página + app</p>
+        <ul><li>Categorías por edad y horarios por sede</li><li>Inscripción a clase de prueba por WhatsApp</li><li>App de seguimiento para entrenadores y familias</li></ul>
+        <a class="btn b-blue" href="https://farallones-landing.onrender.com" target="_blank" rel="noopener">Ver la página</a>
+      </article>
     </div>
   </div>
 </section>
