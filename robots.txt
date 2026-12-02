@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nexalink-desarrollo.onrender.com/sitemap.xml
